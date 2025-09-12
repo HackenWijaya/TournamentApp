@@ -120,3 +120,5 @@ NEXT_PUBLIC_BASE_URL=https://your-vercel-domain.vercel.app
 - Dependensi ini tidak kompatibel dengan lingkungan Linux di Vercel
 - Next.js akan secara otomatis menggunakan versi SWC yang sesuai untuk platform target
 
+#### LINK WEB JADI
+https://tournament-app-pi.vercel.app/
