@@ -5,9 +5,9 @@ import BracketMatch from './BracketMatch';
 interface TournamentMatch {
   id: string;
   round: number;
-  player1: { id: string; name: string } | null;
-  player2: { id: string; name: string } | null;
-  winner: { id: string; name: string } | null;
+  player1: { id: string; name: string; ign?: string } | null;
+  player2: { id: string; name: string; ign?: string } | null;
+  winner: { id: string; name: string; ign?: string } | null;
   player1Id?: string;
   player1Name?: string;
   player2Id?: string;
@@ -88,7 +88,7 @@ const BracketTree: React.FC<BracketTreeProps> = ({
     // Get the winner from the final match
     if (finalMatches.length > 0) {
       const finalMatch = finalMatches[0];
-      return finalMatch.winnerName || (finalMatch.winner ? (finalMatch.winner.ign || finalMatch.winner.name) : null);
+      return finalMatch.winnerName || (finalMatch.winner ? ((finalMatch.winner as any).ign || finalMatch.winner.name) : null);
     }
     
     return null;
