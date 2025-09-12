@@ -1,4 +1,4 @@
-import { PrismaClient, Role } from "@prisma/client";
+import { PrismaClient } from "@prisma/client";
 
 const prisma = new PrismaClient();
 
@@ -16,7 +16,7 @@ export async function getUserRole(email: string) {
   }
 }
 
-export async function updateUserRole(email: string, role: Role) {
+export async function updateUserRole(email: string, role: string) {
   try {
     const user = await prisma.user.update({
       where: { email },
