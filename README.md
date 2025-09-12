@@ -113,3 +113,10 @@ NEXT_PUBLIC_BASE_URL=https://your-vercel-domain.vercel.app
 3. Konfigurasikan custom domain setelah deployment berhasil
 4. Monitor performa aplikasi dengan Vercel Analytics
 
+### Perubahan Terbaru
+
+#### Fix Platform Compatibility Issue
+- Menghapus dependensi `@next/swc-win32-x64-msvc` yang spesifik untuk Windows
+- Dependensi ini tidak kompatibel dengan lingkungan Linux di Vercel
+- Next.js akan secara otomatis menggunakan versi SWC yang sesuai untuk platform target
+

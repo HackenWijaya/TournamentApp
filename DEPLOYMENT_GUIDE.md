@@ -125,6 +125,10 @@ Pastikan environment variables berikut dikonfigurasi dengan benar di Vercel:
    - Pastikan semua dependensi sudah terinstall dengan benar
    - Cek log build di Vercel untuk detail error
 
+5. **Platform compatibility error (@next/swc-win32-x64-msvc)**:
+   - Dependensi ini telah dihapus dari package.json karena tidak kompatibel dengan lingkungan Linux di Vercel
+   - Next.js akan secara otomatis menggunakan versi SWC yang sesuai untuk platform target
+
 ### Tips
 
 1. Gunakan environment variables yang berbeda untuk production dan development
