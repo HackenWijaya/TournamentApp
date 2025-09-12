@@ -1,0 +1,2 @@
+-- Migration for initial setup
+-- This file will be populated by Prisma when you run `npx prisma migrate dev`
