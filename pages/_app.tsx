@@ -1,9 +1,16 @@
-import { AppProps } from "next/app";
+import { SessionProvider } from "next-auth/react";
+import type { AppProps } from "next/app";
+import Layout from "../components/Layout";
 
-const App = ({ Component, pageProps }: AppProps) => {
+export default function App({
+  Component,
+  pageProps: { session, ...pageProps },
+}: AppProps) {
   return (
-    <Component {...pageProps} />
+    <SessionProvider session={session}>
+      <Layout>
+        <Component {...pageProps} />
+      </Layout>
+    </SessionProvider>
   );
-};
-
-export default App;
+}
